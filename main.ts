@@ -44,8 +44,11 @@ try {
   process.exit(1);
 }
 
-// The game and its screenshots ride along so the entry is self-contained.
+// The game, its screenshots, and the build video ride along so the entry is self-contained.
 copyIfPresent(join(BOT_DIR, 'game'), join(OUTPUT_DIR, 'game'));
 copyIfPresent(join(BOT_DIR, 'screenshots'), join(OUTPUT_DIR, 'screenshots'));
+copyIfPresent(join(BOT_DIR, 'video'), join(OUTPUT_DIR, 'video'));
+// The README rides along too, so the entry documents itself.
+copyIfPresent(join(BOT_DIR, 'README.md'), join(OUTPUT_DIR, 'README.md'));
 
 writeFileSync(join(OUTPUT_DIR, 'dossier.json'), JSON.stringify(DOSSIER, null, 2) + '\n');

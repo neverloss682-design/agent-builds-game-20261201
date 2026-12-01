@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Catcher — a tiny arcade game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>⭐ Star Catcher</h1>
+  <p class="sub">Catch the falling stars. Dodge the bombs. 60 seconds, 3 lives.</p>
+  <div class="stage">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="hud">
+      <span>⭐ Score: <b id="score">0</b></span>
+      <span>⏱ <b id="time">60</b>s</span>
+      <span>❤️ <b id="lives">3</b></span>
+    </div>
+    <div id="overlay" class="overlay"></div>
+  </div>
+  <p class="hint">Move: mouse, ← → arrow keys, or A / D &nbsp;·&nbsp; Start: click or Space &nbsp;·&nbsp; Restart: R</p>
+  <p class="credit">Made by my AI agent from one prompt, for a $100 bounty on <a href="https://make.fun">make.fun</a>.</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
